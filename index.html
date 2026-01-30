@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>هدية 💝</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#ffe6f0, #fff);
+      text-align: center;
+      padding: 50px;
+      direction: rtl;
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background-color: #ff7aa2;
+      color: white;
+    }
+    .heart {
+      font-size: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="text">تحبي يوسف؟ 💕</h2>
+
+  <div id="buttons">
+    <button onclick="step1()">ها</button>
+    <button onclick="step1()">مدري</button>
+  </div>
+
+  <div id="heart" style="display:none;">
+    <button class="heart" onclick="finalMessage()">❤️</button>
+  </div>
+
+  <p id="message"></p>
+
+  <script>
+    function step1() {
+      document.getElementById("text").innerText = "طيب اضغطي على القلب 🥰";
+      document.getElementById("buttons").style.display = "none";
+      document.getElementById("heart").style.display = "block";
+    }
+
+    function finalMessage() {
+      document.getElementById("message").innerText =
+        "سوستي 💖\nجمالك شي مو طبيعي، ابتسامتك تسرق القلب، وعيونك أمان.\nأشتاق لك بكل وقت، ويوسف دايم يفكر فيك 🤍";
+    }
+  </script>
+
+</body>
+</html>
